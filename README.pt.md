@@ -6,6 +6,14 @@ Tudo sobre um voo numa caixa preta.
 
 ![Extended Label](images/extended-label.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`Extended-Label-Setup.exe`](download/Extended-Label-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Extended-Label.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFREXT` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 A **Extended Label** abre quando clicas num avião e mostra o plano, os níveis, quem o tem e a rota.
