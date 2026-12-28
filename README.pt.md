@@ -2,13 +2,15 @@
 
 Tudo sobre um voo numa caixa preta.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Extended-Label-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Extended-Label/releases/latest) · [Manual em PDF](manual/Extended-Label-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Extended-Label/total?label=downloads)
 
 ![Extended Label](images/extended-label.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Extended-Label-Quick.exe`](download/Extended-Label-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Extended-Label-Quick.exe`](https://github.com/pmlgdfp/Extended-Label/releases/latest/download/Extended-Label-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFREXT` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **Extended Label** abre quando clicas num avião e mostra o plano, os níveis,
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Extended-Label/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Extended-Label-Quick.exe`](download/Extended-Label-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Extended-Label-Setup.exe`](download/Extended-Label-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Extended-Label.zip`](download/Extended-Label.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Extended-Label.dll`](download/Extended-Label.dll?raw=true) | Só o plugin. |
+| [`Extended-Label-Quick.exe`](https://github.com/pmlgdfp/Extended-Label/releases/latest/download/Extended-Label-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Extended-Label-Setup.exe`](https://github.com/pmlgdfp/Extended-Label/releases/latest/download/Extended-Label-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Extended-Label.zip`](https://github.com/pmlgdfp/Extended-Label/releases/latest/download/Extended-Label.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Extended-Label.dll`](https://github.com/pmlgdfp/Extended-Label/releases/latest/download/Extended-Label.dll) | Só o plugin. |
 
 ### Rápido
 
