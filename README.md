@@ -8,9 +8,11 @@ Everything about a flight in a black box.
 
 ## Install and use, in short
 
-1. Download [`Extended-Label-Setup.exe`](download/Extended-Label-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
-2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Extended-Label.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+1. Download [`Extended-Label-Quick.exe`](download/Extended-Label-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFREXT` and press <kbd>Enter</kbd> to close it or open it again.
+
+There is also the normal installer, the `.zip` and the single files: see [Installation](#installation).
 
 ## Introduction
 
@@ -35,16 +37,26 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 | File | What it is for |
 |---|---|
-| [`Extended-Label-Setup.exe`](download/Extended-Label-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`Extended-Label-Quick.exe`](download/Extended-Label-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Extended-Label-Setup.exe`](download/Extended-Label-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
 | [`Extended-Label.zip`](download/Extended-Label.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
 | [`Extended-Label.dll`](download/Extended-Label.dll?raw=true) | Only the plug-in. |
 
-### With the installer
+### The quick way
 
 1. Close EuroScope.
-2. Open **Extended-Label-Setup.exe**. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+2. Double-click **Extended-Label-Quick.exe** and accept the permission request of Windows. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. When it says **Done**, open EuroScope: **Extended Label** is already on in every profile of the package of your vACC.
+
+> [!TIP]
+> To take it out, open **Extended-Label-Quick.exe** again and answer **Yes**. If the vACC sends a new package and the tool no longer appears, open it too: it switches the tool on again.
+
+### The normal way, with the installer
+
+1. Close EuroScope.
+2. Open **Extended-Label-Setup.exe**.
 3. Choose the **Plugins** folder of the package of your vACC, inside the EuroScope folder (for example, `EuroScope\LPPC\Plugins`).
-4. Press **Install** and wait until it ends.
+4. Press **Install** and wait until it ends. Then load the plug-in in EuroScope, as shown below.
 
 ### By hand
 
@@ -52,6 +64,8 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 2. Copy **Extended-Label.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
 
 ### Loading the plug-in in EuroScope
+
+Only for the normal way and by hand. The quick way already does this.
 
 1. Open EuroScope and press **OTHER SET**, then **Plug-ins...**
 2. Press **Load** and choose **Extended-Label.dll**.
@@ -63,9 +77,9 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 ### Updating and removing
 
-**To update:** close EuroScope and install over it, or replace **Extended-Label.dll** with the new one. The positions of the windows are kept.
+**To update:** open **Extended-Label-Quick.exe** of the new version, or close EuroScope and install over it. The positions of the windows are kept.
 
-**To remove:** in **OTHER SET** > **Plug-ins...**, select **Extended Label**, press **Unload** and delete the file. EuroScope goes back to what it was: none of its files are changed.
+**To remove:** open **Extended-Label-Quick.exe** again and answer **Yes**. By hand: in **OTHER SET** > **Plug-ins...**, select **Extended Label**, press **Unload** and delete the file. EuroScope goes back to what it was.
 
 ## The window
 
@@ -123,6 +137,8 @@ To build it: Python 3 with `pip install ziglang`, the file `EuroScopePlugIn.h` (
 ```
 bash src/build.sh Extended-Label
 ```
+
+The installers are in [`installer`](installer) (NSIS). [`plugon.cpp`](installer/plugon.cpp) is what switches the plug-ins on in the EuroScope profiles.
 
 ## Licence
 
